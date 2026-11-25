@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bigo Live haqida — jonli efirlar olami</title>
+<style>
+:root{--bg:#fff7f1;--ink:#26122b;--mute:#6d5a72;--pink:#ff2d78;--violet:#5b2bd9;--card:#ffffff;--line:#ecd9e6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17091c;--ink:#fbeef6;--mute:#bda6c4;--card:#251030;--line:#3d2149}}
+:root[data-theme="dark"]{--bg:#17091c;--ink:#fbeef6;--mute:#bda6c4;--card:#251030;--line:#3d2149}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;line-height:1.6}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+nav b{font-size:1.25rem;letter-spacing:-.02em}
+nav a{color:var(--mute);text-decoration:none;margin-left:18px;font-size:.95rem}
+nav a:hover,nav a:focus-visible{color:var(--pink);outline:none;text-decoration:underline}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center;padding:40px 0 56px}
+h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1.05;margin:0 0 16px;letter-spacing:-.03em}
+h1 span{background:linear-gradient(90deg,var(--pink),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--mute);font-size:1.1rem;max-width:34em}
+.btn{display:inline-block;margin:18px 10px 0 0;padding:12px 22px;border-radius:999px;background:var(--pink);color:#fff;text-decoration:none;font-weight:700;border:2px solid var(--pink)}
+.btn.alt{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn:focus-visible{outline:3px solid var(--violet);outline-offset:2px}
+.phone{justify-self:center;width:230px;aspect-ratio:9/16;border-radius:28px;border:6px solid var(--ink);background:linear-gradient(160deg,var(--violet),var(--pink));position:relative;overflow:hidden;animation:rise .9s ease both}
+@keyframes rise{from{transform:translateY(24px);opacity:0}to{transform:none;opacity:1}}
+.live{position:absolute;top:14px;left:14px;background:#e11;color:#fff;font-size:.75rem;font-weight:700;padding:3px 10px;border-radius:999px;display:flex;gap:6px;align-items:center}
+.live i{width:7px;height:7px;border-radius:50%;background:#fff;animation:blink 1.2s infinite}
+@keyframes blink{50%{opacity:.2}}
+.chat{position:absolute;left:12px;right:12px;bottom:14px;display:flex;flex-direction:column;gap:6px}
+.chat p{margin:0;background:rgba(0,0,0,.35);color:#fff;font-size:.78rem;padding:5px 10px;border-radius:12px;width:fit-content}
+.stat{display:flex;gap:28px;flex-wrap:wrap;margin-top:24px;color:var(--mute);font-size:.9rem}
+section{padding:36px 0}
+h2{font-size:1.7rem;margin:0 0 20px;letter-spacing:-.02em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.card h3{margin:0 0 6px;font-size:1.05rem}
+.card p{margin:0;color:var(--mute);font-size:.95rem}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.tabs button{font:inherit;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--violet);color:#fff;border-color:var(--violet)}
+.tabs button:focus-visible{outline:3px solid var(--pink)}
+#panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;min-height:90px}
+.tip{border-left:4px solid var(--pink);padding:4px 16px;color:var(--mute);margin:10px 0}
+footer{border-top:1px solid var(--line);margin-top:30px;padding:24px 0;color:var(--mute);font-size:.85rem}
+@media(max-width:720px){.hero{grid-template-columns:1fr}.phone{width:190px}nav a{margin-left:12px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><b>Bigo Live</b><div><a href="#imkon">Imkoniyatlar</a><a href="#qanday">Qanday boshlash</a><a href="#xavfsiz">Xavfsizlik</a></div></nav>
+
+<header class="hero">
+<div>
+<h1>Dunyo bilan <span>jonli</span> muloqot qiling</h1>
+<p class="lead">Bigo Live — jonli efir o‘tkazish va boshqalarning efirlarini tomosha qilish uchun mobil ilova. Qo‘shiq ayting, o‘yin ko‘rsating, suhbatlashing yoki yangi do‘stlar toping.</p>
+<a class="btn" href="#qanday">Boshlash yo‘li</a><a class="btn alt" href="#imkon">Imkoniyatlar</a>
+<div class="stat"><span>Jonli video efir</span><span>Real vaqtda chat</span><span>Sovg‘alar va reytinglar</span></div>
+</div>
+<div class="phone" aria-hidden="true">
+<div class="live"><i></i>JONLI</div>
+<div class="chat"><p>Salom, efir zo‘r!</p><p>Yana bitta qo‘shiq 🎵</p><p>Toshkentdan salom 👋</p></div>
+</div>
+</header>
+
+<section id="imkon">
+<h2>Nimalar qilish mumkin</h2>
+<div class="grid">
+<div class="card"><h3>Jonli efir</h3><p>Telefon kamerasi orqali bir bosishda efirga chiqing va tomoshabinlar bilan gaplashing.</p></div>
+<div class="card"><h3>Guruhli efir</h3><p>Do‘stlaringiz bilan birga video suhbat yoki ko‘p kishilik xona oching.</p></div>
+<div class="card"><h3>Virtual sovg‘alar</h3><p>Tomoshabinlar sevimli efirchilarini virtual sovg‘alar bilan qo‘llab-quvvatlashi mumkin.</p></div>
+<div class="card"><h3>Filtrlar va effektlar</h3><p>Efir paytida yuz effektlari va filtrlardan foydalaning.</p></div>
+</div>
+</section>
+
+<section id="qanday">
+<h2>Qanday boshlash kerak</h2>
+<div class="tabs" role="tablist">
+<button role="tab" aria-selected="true" data-k="0">Tomoshabin</button>
+<button role="tab" aria-selected="false" data-k="1">Efirchi</button>
+</div>
+<div id="panel" role="tabpanel"></div>
+</section>
+
+<section id="xavfsiz">
+<h2>Xavfsizlik bo‘yicha maslahatlar</h2>
+<div class="tip">Shaxsiy ma’lumotlaringizni (manzil, karta raqami, parol) efirda va chatda hech kimga bermang.</div>
+<div class="tip">Pul so‘rayotgan yoki boshqa ilovaga chaqirayotgan notanishlarga ishonmang.</div>
+<div class="tip">Bolalar ilovadan ota-onalari ruxsati va nazorati bilan foydalanishi kerak. Xavfli foydalanuvchini ilova ichida shikoyat qilib bloklang.</div>
+</section>
+
+<footer>Bu sahifa ma’lumot uchun tayyorlangan norasmiy sayt. Bigo Live — o‘z egalarining belgisi. Rasmiy ilovani App Store yoki Google Play’dan yuklab oling.</footer>
+</div>
+<script>
+var data=[
+"Ilovani yuklab oling, telefon raqam yoki ijtimoiy tarmoq orqali ro‘yxatdan o‘ting, bosh sahifada sevimli efirni tanlang va chatda yozing.",
+"Profilingizni to‘ldiring, “Efir” tugmasini bosing, sarlavha yozing va kamerani yoqing. Qoidalarga rioya qilsangiz, tomoshabinlar soni asta-sekin o‘sadi."
+];
+var p=document.getElementById("panel"),b=document.querySelectorAll(".tabs button");
+function show(i){p.textContent=data[i];b.forEach(function(x,j){x.setAttribute("aria-selected",j==i)})}
+b.forEach(function(x,i){x.addEventListener("click",function(){show(i)})});
+show(0);
+</script>
+</body>
+</html>
